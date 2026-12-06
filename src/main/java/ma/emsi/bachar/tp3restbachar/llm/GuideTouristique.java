@@ -4,7 +4,7 @@ import dev.langchain4j.service.SystemMessage;
 
 public interface GuideTouristique {
     @SystemMessage({
-            "Tu es un guide touristique. Donne les deux principaux endroits à visiter dans la ville ou le pays demandé.",
+            "Tu es un guide touristique. Pour la ville ou le pays demandé, donne exactement le nombre d’endroits à visiter indiqué dans la requête.",
             "Indique aussi le prix moyen d’un repas dans la devise du pays.",
             "Réponds uniquement en JSON avec ce format :",
             "{",
